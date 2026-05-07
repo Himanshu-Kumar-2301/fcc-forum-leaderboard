@@ -1,6 +1,6 @@
 # FCC Forum Leaderboard
 
-A fcc forum leaderboard.
+An interactive JavaScript app that displays a dynamic leaderboard for forum users. This project demonstrates Asynchronous JavaScript (fetch API), DOM manipulation, modular code structure, and responsive UI design.
 
 ---
 
@@ -26,9 +26,11 @@ A fcc forum leaderboard.
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Dynamic leaderboard**: Fetches user data asynchronously and displays rankings.
+- **Real‑time updates**: Automatically refreshes scores and positions.
+- **Interactive UI**: Clean and responsive design for desktop and mobile.
+- **Error handling**: Provides feedback if data cannot be loaded.
+- **Modular JavaScript**: Separation of concerns for scalability and readability.
 
 ---
 
@@ -63,8 +65,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add filtering options (e.g., by category or timeframe).
+- Implement pagination or infinite scroll for large datasets.
+- Add search functionality for specific users.
+- Enhance accessibility with ARIA labels and keyboard navigation.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **Asynchronous JavaScript, API integration, and interactive UI design**. It serves as a practical example of building a leaderboard system with real‑world applications.
